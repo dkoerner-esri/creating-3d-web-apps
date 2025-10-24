@@ -1,0 +1,23 @@
+<html>
+  <head>
+    <!-- Load Calcite components from CDN -->
+    <script type="module" src="https://jsdev.arcgis.com/calcite-components/3.3.3/calcite.esm.js"></script>
+
+    <!-- Load the ArcGIS Maps SDK for JavaScript from CDN -->
+    <script src="https://jsdev.arcgis.com/4.34/"></script>
+
+    <!-- Load Map components from CDN-->
+    <script type="module" src="https://jsdev.arcgis.com/4.34/map-components/"></script>
+  </head>
+  <body>
+    <arcgis-scene item-id="223e38245754426c81cff4a16d3db016">
+      <arcgis-zoom slot="top-left"></arcgis-zoom>
+      <arcgis-navigation-toggle slot="top-left"></arcgis-navigation-toggle>
+      <arcgis-compass slot="top-left"> </arcgis-compass>
+    </arcgis-scene>
+    <script type="module">
+      const esriConfig = await $arcgis.import("@arcgis/core/config.js");
+      esriConfig.portalUrl = "https://zrh.mapsdevext.arcgis.com/";
+    </script>
+  </body>
+</html>
